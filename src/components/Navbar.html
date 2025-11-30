@@ -1,0 +1,110 @@
+    <!-- ==============================
+         Google Translate Hidden Node
+    =============================== -->
+    <div id="google_translate_element" class="hidden"></div>
+
+    <!-- ==============================
+         NAVBAR (NOTRANSLATE)
+    =============================== -->
+    <header class="notranslate fixed z-[9999] w-full flex items-center justify-between py-5 px-4 sm:px-12 lg:px-16  bg-black">
+        
+        <!-- Logo -->
+        <a href="#" class="notranslate flex items-center gap-2 text-3xl font-extrabold text-white tracking-tight">
+            <img src="/public/logos/CSLogo.png" alt="" class="h-12 w-auto notranslate">
+            <span class="notranslate text-xl font-display text-cs-yellow1 font-extralight">CLEANSOUND</span>
+        </a>
+        
+        <!-- Desktop Navigation -->
+        <nav class="notranslate hidden lg:flex items-center gap-3">
+
+            <!-- Category Links -->
+            <a href="index.html" class="nav-item notranslate px-2 py-2 bg-white rounded-lg shadow-md hover:bg-[#EFED3C] transition">
+                <img src="/public/photo/home (2).png" alt="" class="h-4 w-auto notranslate">
+            </a>
+            <a href="anime.html" class="nav-item notranslate nav-text px-6 py-1 bg-white text-black text-opacity-50  font-poppins font-medium rounded-lg shadow-md hover:text-opacity-100  hover:font-bold hover:bg-[#EFED3C] transition">Anime</a>
+            <a href="game.html" class="nav-item notranslate nav-text px-6 py-1 bg-white text-black text-opacity-50 font-poppins font-medium rounded-lg shadow-md hover:text-opacity-100  hover:font-bold hover:bg-[#EFED3C] transition">Game</a>
+            <a href="geek.html" class="nav-item notranslate nav-text px-6 py-1 bg-white text-black text-opacity-50 font-poppins font-medium rounded-lg shadow-md hover:text-opacity-100  hover:font-bold hover:bg-[#EFED3C] transition">Geek</a>
+            <a href="event.html" class="nav-item notranslate nav-text px-6 py-1 bg-white text-black text-opacity-50 font-poppins font-medium rounded-lg shadow-md hover:text-opacity-100  hover:font-bold hover:bg-[#EFED3C] transition">Event</a>
+            
+            <!-- Dropdown Bahasa -->
+            <div class="nav-item notranslate relative">
+                <button id="desktop-lang-btn" class="notranslate p-1 bg-white text-cs-dark hover:text-opacity-100 rounded-lg shadow-md hover:bg-[#EFED3C] transition">
+                    <img id="desktop-lang-icon" src="/public/photo/translate.png" class="notranslate h-6 w-auto">
+                </button>
+
+                <!-- MENU DROPDOWN -->
+                <div id="desktop-lang-menu"
+                    class="notranslate absolute right-0 mt-2 w-36 hidden rounded-lg shadow-xl border bg-gray-100 border-gray-200 
+                           z-50 overflow-hidden origin-top transition duration-200 ease-out transform scale-95 opacity-0">
+                    
+                    <a href="#" class="notranslate flex items-center gap-2 px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
+                        <img src="/public/icons/indonesia.png" class="w-4 h-auto"><span class="font-poppins font-medium">Indonesia</span>
+                    </a>
+                    <a href="#" class="notranslate flex items-center gap-2 px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
+                        <img src="/public/icons/united_kingdom.png" class="w-4 h-auto"><span class="font-poppins font-medium">English</span>
+                    </a>
+                    <a href="#" class="notranslate flex items-center gap-2 px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">
+                        <img src="/public/icons/japan.png" class="w-4 h-auto"><span class="font-poppins font-medium">Japanese</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Hamburger -->
+        <button id="open-sidebar-btn"
+            class="notranslate p-2 text-black bg-cs-yellow1 rounded-md hover:bg-white transition shadow-md lg:hidden">
+            <svg class="notranslate h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+        </button>
+    </header>
+
+    <!-- Overlay -->
+    <div id="sidebar-overlay"
+        class="notranslate fixed inset-0 bg-black bg-opacity-50 z-[9999] hidden lg:hidden transition-opacity duration-300 opacity-0"></div>
+
+    <!-- Mobile Sidebar -->
+    <div id="mobile-sidebar"
+        class="notranslate scrollbar-hide fixed top-0 right-0 w-full max-w-sm h-full bg-white shadow-2xl z-[10000] transform translate-x-full 
+               transition-transform duration-300 overflow-y-auto p-6 sm:p-8 no-scrollbar">
+        
+        <!-- Close Button -->
+        <button id="close-sidebar-btn"
+            class="notranslate absolute top-4 right-4 p-2 bg-cs-yellow1 rounded-lg hover:opacity-90 transition shadow-md">
+            <svg class="notranslate w-7 h-7 text-black" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+
+        <!-- Divider -->
+        <div class="h-1 bg-cs-yellow mb-10 mt-16 notranslate"></div>
+
+        <!-- Category Section -->
+        <div class="mb-8">
+                <p class="text-gray-400 text-xs font-bold uppercase tracking-widest mb-4">Category</p>
+                <div class="flex flex-col gap-3">
+                    <a href="index.html" class="nav-item-mobile block w-full bg-white border border-gray-200 rounded-xl py-3 px-4 text-left shadow-sm font-bold text-gray-700 hover:bg-gray-50 transition">Home</a>
+                    <a href="anime.html" class="nav-item-mobile block w-full bg-white border border-gray-200 rounded-xl py-3 px-4 text-left shadow-sm font-bold text-gray-700 hover:bg-gray-50 transition">Anime</a>
+                    <a href="game.html" class="nav-item-mobile block w-full bg-white border border-gray-200 rounded-xl py-3 px-4 text-left shadow-sm font-bold text-gray-700 hover:bg-gray-50 transition">Game</a>
+                    <a href="geek.html" class="nav-item-mobile block w-full bg-white border border-gray-200 rounded-xl py-3 px-4 text-left shadow-sm font-bold text-gray-700 hover:bg-gray-50 transition">Geek</a>
+                    <a href="event.html" class="nav-item-mobile block w-full bg-white border border-gray-200 rounded-xl py-3 px-4 text-left shadow-sm font-bold text-gray-700 hover:bg-gray-50 transition">Event</a>
+                </div>
+        </div>
+
+        <!-- Translation Section -->
+        <div class="notranslate mt-10 pt-6 border-t border-gray-200 translation-section">
+            <p class="text-gray-400 text-xs font-bold uppercase tracking-widest mb-4">Translation</p>
+            <div class="notranslate space-y-4">
+                <a href="#" class="notranslate flex items-center gap-4 py-3 px-4 border-2 border-gray-300 rounded-xl text-md font-semibold text-gray-700 hover:bg-gray-50">
+                    <img src="/public/icons/indonesia.png" class="w-4 h-auto"><span class="font-poppins font-medium">Indonesia</span>
+                </a>
+                <a href="#" class="notranslate flex items-center gap-4 py-3 px-4 border-2 border-gray-300 rounded-xl text-md font-semibold text-gray-700 hover:bg-gray-50">
+                    <img src="/public/icons/united_kingdom.png" class="w-4 h-auto"><span class="font-poppins font-medium">English</span>
+                </a>
+                <a href="#" class="notranslate flex items-center gap-4 py-3 px-4 border-2 border-gray-300 rounded-xl text-md font-semibold text-gray-700 hover:bg-gray-50">
+                    <img src="/public/icons/japan.png" class="w-4 h-auto"><span class="font-poppins font-medium">Japanese</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
